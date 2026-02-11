@@ -1,0 +1,65 @@
+# Global
+
+max-history=5
+sort=-time
+markup=1
+actions=1
+history=1
+default-timeout=5000
+ignore-timeout=0
+group-by=app-name
+max-visible=10
+layer=overlay
+anchor=top-right
+
+
+# Binding
+
+on-button-left=invoke-default-action
+on-button-middle=none
+on-button-right=dismiss
+on-touch=dismiss
+on-notify=none
+
+# Style
+
+font= Noto 10
+width=350
+height=100
+text-alignment=left
+
+# Margins
+outer-margin=0
+margin=15
+padding=8,10
+
+# Borders
+border-size=1
+border-radius=4
+
+# Icons
+icons=1
+max-icon-size=48
+icon-location=left
+icon-border-radius=4
+
+# Colors
+
+background-color=#1e1e2ee6
+text-color=#cdd6f4
+border-color=#b4befe
+progress-color=over #313244e6
+
+[urgency=high]
+border-color=#fab387
+
+# Volume notifications
+[app-name=wpvol]
+layer=overlay
+history=0
+anchor=top-right
+group-by=app-name
+format=<b>%s</b>\n%b
+
+[app-name=wpvol group-index=0]
+invisible=0

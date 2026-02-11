@@ -1,0 +1,196 @@
+00:35:38.900: Platform: Wayland
+00:35:38.900: CPU Name: AMD Ryzen 7 1700X Eight-Core Processor
+00:35:38.900: CPU Speed: 3499.497MHz
+00:35:38.901: Physical Cores: 8, Logical Cores: 16
+00:35:38.901: Physical Memory: 32037MB Total, 29804MB Free
+00:35:38.901: Kernel Version: Linux 6.18.7-arch1-1
+00:35:38.901: Distribution: "Arch Linux" Unknown
+00:35:38.901: Desktop Environment: Hyprland
+00:35:38.901: Session Type: wayland
+00:35:38.903: Current Date/Time: 2026-02-01, 00:35:38
+00:35:38.903: Browser Hardware Acceleration: true
+00:35:38.903: Qt Version: 6.10.2 (runtime), 6.10.1 (compiled)
+00:35:38.903: Portable mode: false
+00:35:38.973: OBS 32.0.4 (linux)
+00:35:38.973: ---------------------------------
+00:35:38.976: ---------------------------------
+00:35:38.976: audio settings reset:
+00:35:38.976: 	samples per sec: 48000
+00:35:38.976: 	speakers:        2
+00:35:38.976: 	max buffering:   960 milliseconds
+00:35:38.976: 	buffering type:  dynamically increasing
+00:35:38.979: ---------------------------------
+00:35:38.979: Initializing OpenGL...
+00:35:38.979: Using EGL/Wayland
+00:35:39.030: Initialized EGL 1.5
+00:35:39.052: Loading up OpenGL on adapter NVIDIA Corporation NVIDIA GeForce GTX 1060 6GB/PCIe/SSE2
+00:35:39.052: OpenGL loaded successfully, version 3.3.0 NVIDIA 580.126.09, shading language 3.30 NVIDIA via Cg compiler
+00:35:39.088: ---------------------------------
+00:35:39.088: video settings reset:
+00:35:39.088: 	base resolution:   1920x1080
+00:35:39.088: 	output resolution: 1920x1080
+00:35:39.088: 	downscale filter:  Bicubic
+00:35:39.088: 	fps:               60/1
+00:35:39.088: 	format:            NV12
+00:35:39.088: 	YUV mode:          Rec. 709/Partial
+00:35:39.088: NV12 texture support enabled
+00:35:39.088: P010 texture support not available
+00:35:39.101: Audio monitoring device:
+00:35:39.101: 	name: Default
+00:35:39.101: 	id: default
+00:35:39.116: ---------------------------------
+00:35:39.119: Failed to load 'en-US' text for module: 'decklink-captions.so'
+00:35:39.121: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+00:35:39.124: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+00:35:39.124: Failed to initialize module 'decklink.so'
+00:35:39.281: [pipewire] Available capture sources:
+00:35:39.281: [pipewire]     - Monitor source
+00:35:39.281: [pipewire]     - Window source
+00:35:39.380: Failed to load 'en-GB' text for module: 'obs-backgroundremoval.so'
+00:35:39.380: [obs-backgroundremoval] Plugin loaded successfully (version 1.3.6)
+00:35:39.380: [obs-backgroundremoval] Failed to open config file /home/maxq/.config/obs-studio/plugin_config/obs-backgroundremoval/config.ini
+00:35:39.380: [obs-backgroundremoval] Failed to open config file /home/maxq/.config/obs-studio/plugin_config/obs-backgroundremoval/config.ini
+00:35:39.644: [obs-backgroundremoval] Latest release is 
+00:35:39.699: LIBVA_DRIVER_NAME variable is set, this could prevent FFmpeg VAAPI from working correctly
+00:35:39.700: VAAPI: Failed to initialize display in vaapi_device_h264_supported
+00:35:39.700: FFmpeg VAAPI H264 encoding not supported
+00:35:39.700: VAAPI: Failed to initialize display in vaapi_device_av1_supported
+00:35:39.700: FFmpeg VAAPI AV1 encoding not supported
+00:35:39.700: VAAPI: Failed to initialize display in vaapi_device_hevc_supported
+00:35:39.700: FFmpeg VAAPI HEVC encoding not supported
+00:35:40.193: [obs-nvenc] NVENC version: 13.0 (compiled) / 13.0 (driver), CUDA driver version: 13.0, AV1 supported: false
+00:35:40.243: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.6.3 | RPC Version: 1)
+00:35:40.243: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.10.1 | Qt version (run-time): 6.10.2
+00:35:40.243: [obs-websocket] [obs_module_load] Linked ASIO Version: 103600
+00:35:40.255: [obs-websocket] [obs_module_load] Module loaded.
+00:35:40.265: ---------------------------------
+00:35:40.265:   Loaded Modules:
+00:35:40.265:     text-freetype2.so
+00:35:40.265:     rtmp-services.so
+00:35:40.265:     obs-x264.so
+00:35:40.265:     obs-websocket.so
+00:35:40.265:     obs-webrtc.so
+00:35:40.265:     obs-vst.so
+00:35:40.265:     obs-transitions.so
+00:35:40.265:     obs-qsv11.so
+00:35:40.265:     obs-outputs.so
+00:35:40.265:     obs-nvenc.so
+00:35:40.265:     obs-libfdk.so
+00:35:40.265:     obs-filters.so
+00:35:40.265:     obs-ffmpeg.so
+00:35:40.265:     obs-backgroundremoval.so
+00:35:40.265:     linux-v4l2.so
+00:35:40.265:     linux-pulseaudio.so
+00:35:40.265:     linux-pipewire.so
+00:35:40.265:     linux-jack.so
+00:35:40.265:     linux-capture.so
+00:35:40.265:     linux-alsa.so
+00:35:40.265:     image-source.so
+00:35:40.265:     frontend-tools.so
+00:35:40.265:     decklink-output-ui.so
+00:35:40.265:     decklink-captions.so
+00:35:40.265: ---------------------------------
+00:35:40.266: ---------------------------------
+00:35:40.266: Available Encoders:
+00:35:40.266:   Video Encoders:
+00:35:40.266: 	- ffmpeg_svt_av1 (SVT-AV1)
+00:35:40.266: 	- ffmpeg_aom_av1 (AOM AV1)
+00:35:40.266: 	- obs_nvenc_h264_tex (NVIDIA NVENC H.264)
+00:35:40.266: 	- obs_nvenc_hevc_tex (NVIDIA NVENC HEVC)
+00:35:40.266: 	- obs_x264 (x264)
+00:35:40.266:   Audio Encoders:
+00:35:40.266: 	- ffmpeg_aac (FFmpeg AAC)
+00:35:40.266: 	- ffmpeg_opus (FFmpeg Opus)
+00:35:40.266: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+00:35:40.266: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+00:35:40.266: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+00:35:40.266: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+00:35:40.266: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+00:35:40.266: 	- libfdk_aac (libfdk AAC)
+00:35:40.266: ==== Startup complete ===============================================
+00:35:40.322: All scene data cleared
+00:35:40.322: ------------------------------------------------
+00:35:40.369: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+00:35:40.369: Deduplication logic is being applied to all monitored sources.
+00:35:40.369: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.10) 15.0.0'
+00:35:40.369: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+00:35:40.370: pulse-input: Started recording from 'alsa_output.pci-0000_1e_00.3.analog-stereo.monitor' (default)
+00:35:40.370: [Loaded global audio device]: 'Desktop Audio'
+00:35:40.370: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.10) 15.0.0'
+00:35:40.371: pulse-input: Audio format: s16le, 48000 Hz, 1 channels
+00:35:40.371: pulse-input: Started recording from 'alsa_input.usb-SM900_Microphon_SM900_Microphone_20191101-00.mono-fallback' (default)
+00:35:40.371: [Loaded global audio device]: 'Mic/Aux'
+00:35:40.371: v4l2-input: Start capture from /dev/video0
+00:35:40.386: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+00:35:40.386: Deduplication logic is being applied to all monitored sources.
+00:35:40.527: v4l2-input: Input: 0
+00:35:40.601: v4l2-input: Resolution: 1920x1080
+00:35:40.601: v4l2-input: Pixelformat: YUYV
+00:35:40.601: v4l2-input: Linesize: 3840 Bytes
+00:35:40.601: v4l2-input: Framerate: 5.00 fps
+00:35:40.606: v4l2-input: /dev/video0: select timeout set to 1000000 (5x frame periods)
+00:35:40.606: [obs-backgroundremoval] Background filter created
+00:35:40.663: [obs-backgroundremoval] Background filter updated
+00:35:40.720: [obs-backgroundremoval] Model models/mediapipe.onnx input 0: name input_1:0 shape (4 dim) 1 x 144 x 256 x 3
+00:35:40.720: [obs-backgroundremoval] Model models/mediapipe.onnx output 0: name segment:0 shape (4 dim) 1 x 144 x 256 x 2
+00:35:40.720: [obs-backgroundremoval] Allocated 110592 sized float-array for input 0
+00:35:40.720: [obs-backgroundremoval] Allocated 73728 sized float-array for output 0
+00:35:40.722: [obs-backgroundremoval] Background Removal Filter Options:
+00:35:40.722: [obs-backgroundremoval]   Source: Background Removal
+00:35:40.722: [obs-backgroundremoval]   Model: models/mediapipe.onnx
+00:35:40.722: [obs-backgroundremoval]   Inference Device: cpu
+00:35:40.722: [obs-backgroundremoval]   Num Threads: 1
+00:35:40.722: [obs-backgroundremoval]   Enable Threshold: true
+00:35:40.722: [obs-backgroundremoval]   Threshold: 0.500000
+00:35:40.722: [obs-backgroundremoval]   Contour Filter: 0.150000
+00:35:40.722: [obs-backgroundremoval]   Smooth Contour: 1.000000
+00:35:40.722: [obs-backgroundremoval]   Mask Expansion: 1.000000
+00:35:40.722: [obs-backgroundremoval]   Feather: 0.400000
+00:35:40.722: [obs-backgroundremoval]   Mask Every X Frames: 1
+00:35:40.722: [obs-backgroundremoval]   Enable Image Similarity: true
+00:35:40.722: [obs-backgroundremoval]   Image Similarity Threshold: 35.000000
+00:35:40.722: [obs-backgroundremoval]   Blur Background: 7
+00:35:40.722: [obs-backgroundremoval]   Enable Focal Blur: true
+00:35:40.722: [obs-backgroundremoval]   Blur Focus Point: 0.000000
+00:35:40.722: [obs-backgroundremoval]   Blur Focus Depth: 0.000000
+00:35:40.722: [obs-backgroundremoval]   Disabled: true
+00:35:40.722: [obs-backgroundremoval]   Model file path: /usr/share/obs/obs-plugins/obs-backgroundremoval/models/mediapipe.onnx
+00:35:40.723: Switched to scene 'Scene'
+00:35:40.723: ------------------------------------------------
+00:35:40.723: Loaded scenes:
+00:35:40.723: - scene 'Scene':
+00:35:40.723:     - source: 'Video Capture Device (V4L2)' (v4l2_input)
+00:35:40.723:         - filter: 'Background Removal' (background_removal)
+00:35:40.723: ------------------------------------------------
+00:35:40.738: [obs-backgroundremoval] Background filter activated
+00:35:41.131: adding 42 milliseconds of audio buffering, total audio buffering is now 42 milliseconds (source: Desktop Audio)
+00:35:41.131: 
+00:35:41.570: [obs-backgroundremoval] Background mask is empty during render, skipping frame.
+00:35:48.191: Attempting to reset output capability of '/dev/video0'
+00:35:48.191: Attempting to reset output capability of '/dev/video1'
+00:35:48.192: Virtual camera started
+00:35:48.202: ==== Virtual Camera Start ==========================================
+00:35:48.202: Starting Virtual Camera output to Program
+00:36:50.071: Output 'virtualcam_output': stopping
+00:36:50.071: Output 'virtualcam_output': Total frames output: 3711
+00:36:50.071: Output 'virtualcam_output': Total drawn frames: 3710 (3712 attempted)
+00:36:50.071: Output 'virtualcam_output': Number of lagged frames due to rendering lag/stalls: 2 (0.1%)
+00:36:50.074: ==== Virtual Camera Stop ===========================================
+00:36:50.075: Virtual camera stopped
+00:36:51.358: ==== Shutting down ==================================================
+00:36:51.388: pulse-input: Stopped recording from 'alsa_output.pci-0000_1e_00.3.analog-stereo.monitor'
+00:36:51.388: pulse-input: Got 2832 packets with 3398400 frames
+00:36:51.388: Deduplication logic stopped.
+00:36:51.389: pulse-input: Stopped recording from 'alsa_input.usb-SM900_Microphon_SM900_Microphone_20191101-00.mono-fallback'
+00:36:51.389: pulse-input: Got 2831 packets with 3397200 frames
+00:36:51.419: v4l2-input: /dev/video0: Stopped capture after 700 frames
+00:36:51.461: [obs-backgroundremoval] Background filter destroyed
+00:36:51.461: [obs-backgroundremoval] Background removal filter destructor called
+00:36:51.488: All scene data cleared
+00:36:51.488: ------------------------------------------------
+00:36:51.575: [obs-websocket] [obs_module_unload] Shutting down...
+00:36:51.576: Tried to call obs_frontend_remove_event_callback with no callbacks!
+00:36:51.576: [obs-websocket] [obs_module_unload] Finished shutting down.
+00:36:51.576: [obs-backgroundremoval] plugin unloaded
+00:36:51.586: [Scripting] Total detached callbacks: 0
+00:36:51.587: Freeing OBS context data

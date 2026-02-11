@@ -1,0 +1,187 @@
+00:08:52.193: Platform: Wayland
+00:08:52.193: CPU Name: AMD Ryzen 7 1700X Eight-Core Processor
+00:08:52.193: CPU Speed: 2442.801MHz
+00:08:52.193: Physical Cores: 8, Logical Cores: 16
+00:08:52.193: Physical Memory: 32037MB Total, 1738MB Free
+00:08:52.193: Kernel Version: Linux 6.18.7-arch1-1
+00:08:52.193: Distribution: "Arch Linux" Unknown
+00:08:52.194: Desktop Environment: Hyprland
+00:08:52.194: Session Type: wayland
+00:08:52.195: Current Date/Time: 2026-02-01, 00:08:52
+00:08:52.195: Browser Hardware Acceleration: true
+00:08:52.195: Qt Version: 6.10.2 (runtime), 6.10.1 (compiled)
+00:08:52.195: Portable mode: false
+00:08:52.252: OBS 32.0.4 (linux)
+00:08:52.252: ---------------------------------
+00:08:52.253: ---------------------------------
+00:08:52.253: audio settings reset:
+00:08:52.253: 	samples per sec: 48000
+00:08:52.253: 	speakers:        2
+00:08:52.253: 	max buffering:   960 milliseconds
+00:08:52.253: 	buffering type:  dynamically increasing
+00:08:52.255: ---------------------------------
+00:08:52.255: Initializing OpenGL...
+00:08:52.255: Using EGL/Wayland
+00:08:52.312: Initialized EGL 1.5
+00:08:52.341: Loading up OpenGL on adapter NVIDIA Corporation NVIDIA GeForce GTX 1060 6GB/PCIe/SSE2
+00:08:52.341: OpenGL loaded successfully, version 3.3.0 NVIDIA 580.126.09, shading language 3.30 NVIDIA via Cg compiler
+00:08:52.375: ---------------------------------
+00:08:52.375: video settings reset:
+00:08:52.375: 	base resolution:   1920x1080
+00:08:52.375: 	output resolution: 1920x1080
+00:08:52.375: 	downscale filter:  Bicubic
+00:08:52.375: 	fps:               60/1
+00:08:52.375: 	format:            NV12
+00:08:52.375: 	YUV mode:          Rec. 709/Partial
+00:08:52.375: NV12 texture support enabled
+00:08:52.375: P010 texture support not available
+00:08:52.376: Audio monitoring device:
+00:08:52.376: 	name: Default
+00:08:52.376: 	id: default
+00:08:52.392: ---------------------------------
+00:08:52.393: Failed to load 'en-US' text for module: 'decklink-captions.so'
+00:08:52.395: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+00:08:52.396: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+00:08:52.396: Failed to initialize module 'decklink.so'
+00:08:52.542: [pipewire] Available capture sources:
+00:08:52.542: [pipewire]     - Monitor source
+00:08:52.542: [pipewire]     - Window source
+00:08:52.550: v4l2loopback not installed, virtual camera not registered
+00:08:52.589: Failed to load 'en-GB' text for module: 'obs-backgroundremoval.so'
+00:08:52.589: [obs-backgroundremoval] Plugin loaded successfully (version 1.3.6)
+00:08:52.589: [obs-backgroundremoval] Failed to open config file /home/maxq/.config/obs-studio/plugin_config/obs-backgroundremoval/config.ini
+00:08:52.589: [obs-backgroundremoval] Failed to open config file /home/maxq/.config/obs-studio/plugin_config/obs-backgroundremoval/config.ini
+00:08:52.727: [obs-backgroundremoval] Latest release is 
+00:08:52.748: LIBVA_DRIVER_NAME variable is set, this could prevent FFmpeg VAAPI from working correctly
+00:08:52.748: VAAPI: Failed to initialize display in vaapi_device_h264_supported
+00:08:52.748: FFmpeg VAAPI H264 encoding not supported
+00:08:52.748: VAAPI: Failed to initialize display in vaapi_device_av1_supported
+00:08:52.749: FFmpeg VAAPI AV1 encoding not supported
+00:08:52.749: VAAPI: Failed to initialize display in vaapi_device_hevc_supported
+00:08:52.749: FFmpeg VAAPI HEVC encoding not supported
+00:08:53.233: [obs-nvenc] NVENC version: 13.0 (compiled) / 13.0 (driver), CUDA driver version: 13.0, AV1 supported: false
+00:08:53.273: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.6.3 | RPC Version: 1)
+00:08:53.273: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.10.1 | Qt version (run-time): 6.10.2
+00:08:53.273: [obs-websocket] [obs_module_load] Linked ASIO Version: 103600
+00:08:53.281: [obs-websocket] [obs_module_load] Module loaded.
+00:08:53.286: ---------------------------------
+00:08:53.286:   Loaded Modules:
+00:08:53.286:     text-freetype2.so
+00:08:53.286:     rtmp-services.so
+00:08:53.286:     obs-x264.so
+00:08:53.286:     obs-websocket.so
+00:08:53.286:     obs-webrtc.so
+00:08:53.286:     obs-vst.so
+00:08:53.286:     obs-transitions.so
+00:08:53.286:     obs-qsv11.so
+00:08:53.286:     obs-outputs.so
+00:08:53.286:     obs-nvenc.so
+00:08:53.286:     obs-libfdk.so
+00:08:53.286:     obs-filters.so
+00:08:53.286:     obs-ffmpeg.so
+00:08:53.286:     obs-backgroundremoval.so
+00:08:53.286:     linux-v4l2.so
+00:08:53.286:     linux-pulseaudio.so
+00:08:53.286:     linux-pipewire.so
+00:08:53.286:     linux-jack.so
+00:08:53.286:     linux-capture.so
+00:08:53.286:     linux-alsa.so
+00:08:53.286:     image-source.so
+00:08:53.286:     frontend-tools.so
+00:08:53.286:     decklink-output-ui.so
+00:08:53.286:     decklink-captions.so
+00:08:53.286: ---------------------------------
+00:08:53.287: ---------------------------------
+00:08:53.287: Available Encoders:
+00:08:53.287:   Video Encoders:
+00:08:53.287: 	- ffmpeg_svt_av1 (SVT-AV1)
+00:08:53.287: 	- ffmpeg_aom_av1 (AOM AV1)
+00:08:53.287: 	- obs_nvenc_h264_tex (NVIDIA NVENC H.264)
+00:08:53.287: 	- obs_nvenc_hevc_tex (NVIDIA NVENC HEVC)
+00:08:53.287: 	- obs_x264 (x264)
+00:08:53.287:   Audio Encoders:
+00:08:53.287: 	- ffmpeg_aac (FFmpeg AAC)
+00:08:53.287: 	- ffmpeg_opus (FFmpeg Opus)
+00:08:53.287: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+00:08:53.287: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+00:08:53.287: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+00:08:53.287: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+00:08:53.287: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+00:08:53.287: 	- libfdk_aac (libfdk AAC)
+00:08:53.287: ==== Startup complete ===============================================
+00:08:53.321: All scene data cleared
+00:08:53.321: ------------------------------------------------
+00:08:53.331: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+00:08:53.331: Deduplication logic is being applied to all monitored sources.
+00:08:53.332: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.10) 15.0.0'
+00:08:53.332: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+00:08:53.332: pulse-input: Started recording from 'alsa_output.pci-0000_1e_00.3.analog-stereo.monitor' (default)
+00:08:53.332: [Loaded global audio device]: 'Desktop Audio'
+00:08:53.333: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.10) 15.0.0'
+00:08:53.333: pulse-input: Audio format: s16le, 48000 Hz, 1 channels
+00:08:53.333: pulse-input: Started recording from 'alsa_input.usb-SM900_Microphon_SM900_Microphone_20191101-00.mono-fallback' (default)
+00:08:53.333: [Loaded global audio device]: 'Mic/Aux'
+00:08:53.335: Switched to scene 'Scene'
+00:08:53.335: ------------------------------------------------
+00:08:53.335: Loaded scenes:
+00:08:53.335: - scene 'Scene':
+00:08:53.335: ------------------------------------------------
+00:08:53.356: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+00:08:53.356: Deduplication logic is being applied to all monitored sources.
+00:08:53.896: adding 21 milliseconds of audio buffering, total audio buffering is now 21 milliseconds (source: Desktop Audio)
+00:08:53.896: 
+00:09:07.514: v4l2-input: Start capture from 
+00:09:07.514: v4l2-input: Unable to open device
+00:09:07.514: v4l2-input: Initialization failed, errno: No such file or directory
+00:09:07.517: User added source 'Video Capture Device (V4L2)' (v4l2_input) to scene 'Scene'
+00:09:07.524: v4l2-input: /dev/video1 seems to not support video capture
+00:09:07.525: v4l2-input: Found device 'A4tech FHD 1080P PC Camera: A4t' at /dev/video0
+00:09:07.527: v4l2-input: Found input 'Camera 1' (Index 0)
+00:09:07.527: v4l2-controls: setting default for Power Line Frequency to 1
+00:09:07.527: v4l2-controls: setting default for Auto Exposure to 3
+00:09:07.528: v4l2-input: Pixelformat: Motion-JPEG (available)
+00:09:07.528: v4l2-input: Pixelformat: YUYV 4:2:2 (available)
+00:09:07.528: v4l2-input: Pixelformat: RGB3 (Emulated) (unavailable)
+00:09:07.528: v4l2-input: Pixelformat: BGR3 (Emulated) (available)
+00:09:07.528: v4l2-input: Pixelformat: YU12 (Emulated) (available)
+00:09:07.528: v4l2-input: Pixelformat: YV12 (Emulated) (available)
+00:09:07.529: v4l2-input: Stepwise and Continuous framesizes are currently hardcoded
+00:09:07.530: v4l2-input: Stepwise and Continuous framerates are currently hardcoded
+00:09:07.533: v4l2-input: Pixelformat: Motion-JPEG (available)
+00:09:07.533: v4l2-input: Pixelformat: YUYV 4:2:2 (available)
+00:09:07.533: v4l2-input: Pixelformat: RGB3 (Emulated) (unavailable)
+00:09:07.533: v4l2-input: Pixelformat: BGR3 (Emulated) (available)
+00:09:07.533: v4l2-input: Pixelformat: YU12 (Emulated) (available)
+00:09:07.533: v4l2-input: Pixelformat: YV12 (Emulated) (available)
+00:09:07.534: v4l2-input: Stepwise and Continuous framesizes are currently hardcoded
+00:09:07.534: v4l2-input: Stepwise and Continuous framerates are currently hardcoded
+00:09:07.538: v4l2-input: Stepwise and Continuous framerates are currently hardcoded
+00:09:07.561: v4l2-input: Start capture from /dev/video0
+00:09:07.561: v4l2-input: Unable to set input 0
+00:09:07.561: v4l2-input: Initialization failed, errno: Device or resource busy
+00:09:27.446: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef39ac3ec0 with focusing surface 0x55ef3d0e0650
+00:09:29.002: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:29.295: This plugin supports grabbing the mouse only for popup windows
+00:09:29.520: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:30.886: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:31.116: This plugin supports grabbing the mouse only for popup windows
+00:09:31.116: This plugin supports grabbing the mouse only for popup windows
+00:09:32.563: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:32.755: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:33.464: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:33.855: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:34.259: This plugin supports grabbing the mouse only for popup windows
+00:09:34.259: This plugin supports grabbing the mouse only for popup windows
+00:09:34.793: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:36.119: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:36.442: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:36.861: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55ef396094a0 with focusing surface 0x55ef3d0e0650
+00:09:40.449: ==== Shutting down ==================================================
+00:09:40.472: pulse-input: Stopped recording from 'alsa_output.pci-0000_1e_00.3.analog-stereo.monitor'
+00:09:40.472: pulse-input: Got 1884 packets with 2260800 frames
+00:09:40.472: Deduplication logic stopped.
+00:09:40.472: pulse-input: Stopped recording from 'alsa_input.usb-SM900_Microphon_SM900_Microphone_20191101-00.mono-fallback'
+00:09:40.472: pulse-input: Got 1884 packets with 2260800 frames
+00:09:40.490: All scene data cleared
+00:09:40.490: ------------------------------------------------
+00:09:40.492: This plugin supports grabbing the mouse only for popup windows

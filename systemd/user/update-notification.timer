@@ -1,0 +1,9 @@
+[Unit]
+Description=Run update check on Saturday at 1900
+
+[Timer]
+OnCalendar=Sat 19:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,4 @@
+singleton ColorPallete 1.0 ColorPallete.qml
+singleton Style 1.0 Style.qml
+singleton Spacing 1.0 Spacing.qml
+singleton WeatherIcons 1.0 WeatherIcons.qml

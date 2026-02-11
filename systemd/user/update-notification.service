@@ -1,0 +1,8 @@
+[Unit]
+Description=Check for updates in pacman and yay (if exists)
+
+[Service]
+ExecStart=/usr/local/bin/update-notification
+
+[Install]
+WantedBy=default.target

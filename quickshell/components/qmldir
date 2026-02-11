@@ -1,0 +1,19 @@
+singleton SystemTimeReader 1.0 SystemTimeReader.qml
+WidgetShadow 1.0 WidgetShadow.qml
+Icon 1.0 Icon.qml
+MonitorRing 1.0 MonitorRing.qml
+RoundButtonWrapper 1.0 RoundButtonWrapper.qml
+ButtonWrapper 1.0 ButtonWrapper.qml
+Marquee 1.0 Marquee.qml
+RoundImage 1.0 RoundImage.qml
+NetworkIcon 1.0 NetworkIcon.qml
+VolumeIcon 1.0 VolumeIcon.qml
+ColorizedIconImage 1.0 ColorizedIconImage.qml
+WidgetMouseArea 1.0 WidgetMouseArea.qml
+Popup 1.0 Popup.qml
+PopupContent 1.0 PopupContent.qml
+singleton PopupManager 1.0 PopupManager.qml
+RoundedCornersImage 1.0 RoundedCornersImage.qml
+Separator 1.0 Separator.qml
+ButtonImage 1.0 ButtonImage.qml
+ControlSlider 1.0 ControlSlider.qml

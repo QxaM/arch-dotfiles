@@ -1,0 +1,754 @@
+{
+    "A4tech FHD 1080P PC Camera Analog Stereo": {
+        "pos": {
+            "x": -120.0,
+            "y": -120.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "BLE MIDI 1": {
+        "pos": {
+            "x": -180.0,
+            "y": 320.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "Family 17h (Models 00h-0fh) HD Audio Controller Analog Stereo": {
+        "pos": {
+            "x": 240.0,
+            "y": -120.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "GP106 High Definition Audio Controller Digital Stereo (HDMI)": {
+        "pos": {
+            "x": 350.0,
+            "y": 200.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "Midi-Bridge": {
+        "pos": {
+            "x": 260.0,
+            "y": 520.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "SM900 Microphone  Mono": {
+        "pos": {
+            "x": 240.0,
+            "y": 340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "Zen": {
+        "pos": {
+            "x": -190.0,
+            "y": 830.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture": {
+        "pos": {
+            "x": 340.0,
+            "y": 720.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-106": {
+        "pos": {
+            "x": 460.0,
+            "y": 1100.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-113": {
+        "pos": {
+            "x": 460.0,
+            "y": 1100.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-148": {
+        "pos": {
+            "x": 460.0,
+            "y": 1100.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-149": {
+        "pos": {
+            "x": 240.0,
+            "y": 1000.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-150": {
+        "pos": {
+            "x": 360.0,
+            "y": 1340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-181": {
+        "pos": {
+            "x": 360.0,
+            "y": 1340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-182": {
+        "pos": {
+            "x": 140.0,
+            "y": 1120.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-183": {
+        "pos": {
+            "x": 120.0,
+            "y": 1400.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-185": {
+        "pos": {
+            "x": 120.0,
+            "y": 1400.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-214": {
+        "pos": {
+            "x": 120.0,
+            "y": 1400.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-215": {
+        "pos": {
+            "x": 270.0,
+            "y": 1640.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-216": {
+        "pos": {
+            "x": 360.0,
+            "y": 2040.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-247": {
+        "pos": {
+            "x": 360.0,
+            "y": 2040.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-248": {
+        "pos": {
+            "x": 140.0,
+            "y": 1820.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-249": {
+        "pos": {
+            "x": 120.0,
+            "y": 2100.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-250": {
+        "pos": {
+            "x": 240.0,
+            "y": 2220.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-267": {
+        "pos": {
+            "x": 120.0,
+            "y": 2100.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-268": {
+        "pos": {
+            "x": 240.0,
+            "y": 2310.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-269": {
+        "pos": {
+            "x": 460.0,
+            "y": 2200.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-270": {
+        "pos": {
+            "x": 460.0,
+            "y": 2300.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-273": {
+        "pos": {
+            "x": 240.0,
+            "y": 2610.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-275": {
+        "pos": {
+            "x": 460.0,
+            "y": 2500.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-277": {
+        "pos": {
+            "x": 460.0,
+            "y": 2600.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-280": {
+        "pos": {
+            "x": 440.0,
+            "y": 3110.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-281": {
+        "pos": {
+            "x": 260.0,
+            "y": 3030.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-282": {
+        "pos": {
+            "x": 360.0,
+            "y": 3440.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-313": {
+        "pos": {
+            "x": 360.0,
+            "y": 3440.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-314": {
+        "pos": {
+            "x": 140.0,
+            "y": 3220.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-315": {
+        "pos": {
+            "x": 360.0,
+            "y": 3740.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-346": {
+        "pos": {
+            "x": 360.0,
+            "y": 3740.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-347": {
+        "pos": {
+            "x": 140.0,
+            "y": 3520.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-348": {
+        "pos": {
+            "x": 360.0,
+            "y": 4040.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-379": {
+        "pos": {
+            "x": 360.0,
+            "y": 4040.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-380": {
+        "pos": {
+            "x": 140.0,
+            "y": 3820.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-381": {
+        "pos": {
+            "x": 120.0,
+            "y": 4100.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-382": {
+        "pos": {
+            "x": 360.0,
+            "y": 4340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-400": {
+        "pos": {
+            "x": 360.0,
+            "y": 4340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-401": {
+        "pos": {
+            "x": 30.0,
+            "y": 4100.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-402": {
+        "pos": {
+            "x": 460.0,
+            "y": 4200.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-405": {
+        "pos": {
+            "x": 460.0,
+            "y": 4300.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-406": {
+        "pos": {
+            "x": 460.0,
+            "y": 4400.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-407": {
+        "pos": {
+            "x": 460.0,
+            "y": 4500.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-408": {
+        "pos": {
+            "x": 260.0,
+            "y": 4830.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-409": {
+        "pos": {
+            "x": 240.0,
+            "y": 5340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-85": {
+        "pos": {
+            "x": 20.0,
+            "y": 5220.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-241": {
+        "pos": {
+            "x": -140.0,
+            "y": -140.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-242": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-245": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-272": {
+        "pos": {
+            "x": -200.0,
+            "y": 540.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-305": {
+        "pos": {
+            "x": 240.0,
+            "y": 340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-371": {
+        "pos": {
+            "x": 240.0,
+            "y": 340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-404": {
+        "pos": {
+            "x": -200.0,
+            "y": 710.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-81": {
+        "pos": {
+            "x": 40.0,
+            "y": 740.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-126": {
+        "pos": {
+            "x": -140.0,
+            "y": -140.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-173": {
+        "pos": {
+            "x": 240.0,
+            "y": 340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-239": {
+        "pos": {
+            "x": 240.0,
+            "y": 340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-373": {
+        "pos": {
+            "x": -200.0,
+            "y": 540.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-374": {
+        "pos": {
+            "x": 240.0,
+            "y": 340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-375": {
+        "pos": {
+            "x": 240.0,
+            "y": 340.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-377": {
+        "pos": {
+            "x": -200.0,
+            "y": 710.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-117": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-135": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-234": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-240": {
+        "pos": {
+            "x": -200.0,
+            "y": 540.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-333": {
+        "pos": {
+            "x": -200.0,
+            "y": 640.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-372": {
+        "pos": {
+            "x": -200.0,
+            "y": 710.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-399": {
+        "pos": {
+            "x": -200.0,
+            "y": 710.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-79": {
+        "pos": {
+            "x": -200.0,
+            "y": 710.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-175": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-176": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-179": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-211": {
+        "pos": {
+            "x": -200.0,
+            "y": 540.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-274": {
+        "pos": {
+            "x": -200.0,
+            "y": 640.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-343": {
+        "pos": {
+            "x": -200.0,
+            "y": 710.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-112": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-118": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-143": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-144": {
+        "pos": {
+            "x": -200.0,
+            "y": 540.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-235": {
+        "pos": {
+            "x": -200.0,
+            "y": 640.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-309": {
+        "pos": {
+            "x": -200.0,
+            "y": 710.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-311": {
+        "pos": {
+            "x": -200.0,
+            "y": 710.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-80": {
+        "pos": {
+            "x": -200.0,
+            "y": 710.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-82": {
+        "pos": {
+            "x": 240.0,
+            "y": 1000.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-92": {
+        "pos": {
+            "x": 100.0,
+            "y": 1000.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-142": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    },
+    "wiremix-capture-202": {
+        "pos": {
+            "x": 240.0,
+            "y": 60.0
+        },
+        "is_split": false,
+        "::is_folded": false
+    }
+}
