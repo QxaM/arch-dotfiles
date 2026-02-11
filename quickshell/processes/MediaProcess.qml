@@ -20,7 +20,7 @@ Singleton {
   readonly property bool isPlaying: !!activePlayer?.isPlaying
   readonly property bool canGoPrevious: !!activePlayer?.canGoPrevious
   readonly property bool canGoNext: !!activePlayer?.canGoNext
-  readonly property string trackArtist: activePlayer?.trackArtist || "No artist"
+  readonly property string trackArtist: activePlayer?.trackArtist || activePlayer?.trackAlbum || "No artist"
   readonly property string trackTitle: activePlayer?.trackTitle || "No title"
   readonly property url trackArtUrl: activePlayer?.trackArtUrl || defaultAlbumCover
   readonly property real trackLength: activePlayer?.length || 0
