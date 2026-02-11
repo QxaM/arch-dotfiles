@@ -9,7 +9,7 @@ Singleton {
 
   readonly property url defaultAlbumCover: Quickshell.iconPath("media-album-cover")
 
-  readonly property list<MprisPlayer> players: Mpris.players.values
+  readonly property list<MprisPlayer> players: Mpris.players.values.filter(player => player.identity.toLowerCase() !== 'chromium')
   readonly property MprisPlayer activePlayer: {
     if (players.length <= 0) {
       return null;
